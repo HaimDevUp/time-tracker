@@ -1,0 +1,216 @@
+.time-tracker {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.tracker-controls {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 15px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.input-group input:disabled {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+}
+
+.button-group {
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-left: 10px;
+}
+
+.btn-start {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn-start:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.btn-stop {
+  background-color: #f44336;
+  color: white;
+}
+
+.btn-stop:hover {
+  background-color: #da190b;
+}
+
+.btn-resume {
+  background-color: #2196F3;
+  color: white;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.btn-resume:hover:not(:disabled) {
+  background-color: #0b7dda;
+}
+
+.btn-resume:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-save {
+  background-color: #FF9800;
+  color: white;
+  padding: 12px 30px;
+  font-size: 16px;
+}
+
+.btn-save:hover:not(:disabled) {
+  background-color: #e68900;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.timer-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 4px;
+  border: 2px solid #4CAF50;
+}
+
+.timer-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.timer-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4CAF50;
+  font-family: 'Courier New', monospace;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.time-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.time-table thead {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.time-table th {
+  padding: 15px;
+  text-align: right;
+  font-weight: 600;
+  border-bottom: 2px solid #45a049;
+}
+
+.time-table td {
+  padding: 12px 15px;
+  text-align: right;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.time-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.time-table tbody tr.active-row {
+  background-color: #e3f2fd;
+  font-weight: 600;
+}
+
+.time-table .total-time {
+  font-weight: 600;
+  color: #4CAF50;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 40px !important;
+  font-style: italic;
+}
+
+.save-section {
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.save-info {
+  margin-top: 15px;
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .time-tracker {
+    padding: 10px;
+  }
+
+  .time-table {
+    font-size: 14px;
+  }
+
+  .time-table th,
+  .time-table td {
+    padding: 8px;
+  }
+
+  .btn {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+}
